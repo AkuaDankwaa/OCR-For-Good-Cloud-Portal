@@ -2,7 +2,7 @@
 
 A full-stack, cloud-deployed multi-topic text digitisation and data routing platform built to optimize public sector information accessibility. This application utilizes responsive web interfaces linked with native parsing engines to extract text streams flawlessly from mixed media layouts and digital files with zero server runtime exceptions.
 
-🚀 [Access the Live Cloud Application Interface on Hugging Face Spaces](Ocr For Good - a Hugging Face Space by Akua-12)
+🚀 [Access the Live Cloud Application Interface on Hugging Face Spaces](https://huggingface.co/spaces/Akua-12/ocr_for_good)
 
 ## 🛠️ Production Tech Stack
 * **Web UI Framework:** Gradio Web Interface Engine
